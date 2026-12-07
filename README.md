@@ -1,4 +1,4 @@
-# 👋 Hi there｜I am huff
+# 👋 Hi there｜I am boo
 
 <p>
 <img src="assets/avatar.jpg" width="72" height="72" alt="avatar" style="border-radius:50%;object-fit:cover;vertical-align:middle;">
