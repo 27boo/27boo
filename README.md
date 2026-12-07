@@ -1,7 +1,7 @@
 # 👋 Hi there｜I am boo
 
 <p>
-<img src="assets/avatar.jpg" width="72" height="72" alt="avatar" style="border-radius:50%;object-fit:cover;vertical-align:middle;">
+<img src="assets/avatar.png" width="72" height="72" alt="avatar" style="border-radius:50%;object-fit:cover;vertical-align:middle;">
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=94A3B8&size=17&center=false&vCenter=true&height=24&width=520&lines=Building+in+public;AI+%2B+independent+building;Solo+builder+%7C+Digital+nomad" style="vertical-align:50%;">
 </p>
@@ -19,8 +19,8 @@
 
 ### Github Stats
 <p align="left">
-  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api?username=huff7&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huff7&layout=compact&theme=transparent&hide_border=true" />
+  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api?username=27boo&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=27boo&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
 ---
@@ -28,7 +28,7 @@
 ### Connect
 <p align="left">
   <a href="https://x.com/27huff" target="_blank">
-    <img src="https://img.shields.io/badge/X-@27huff-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @27huff">
+    <img src="https://img.shields.io/badge/X-@boo2ai-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @boo2ai">
   </a>
 </p>
 
